@@ -16,7 +16,7 @@ module "resource_group" {
 
 module "cloud_logs" {
   source            = "terraform-ibm-modules/cloud-logs/ibm"
-  version           = "3.0.6"
+  version           = "3.0.7"
   resource_group_id = module.resource_group.resource_group_id
   region            = var.region
   data_storage = {
